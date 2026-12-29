@@ -1,0 +1,14 @@
+# Model checkpoints
+models/*
+
+# Probe / scoring outputs
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

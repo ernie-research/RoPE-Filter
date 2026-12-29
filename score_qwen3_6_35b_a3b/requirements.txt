@@ -1,0 +1,4 @@
+torch>=2.6
+transformers>=5.6     # model_type qwen3_5_moe
+flash-linear-attention>=0.4.1   # fast Gated DeltaNet kernels (optional, the torch fallback is slow)
+numpy
